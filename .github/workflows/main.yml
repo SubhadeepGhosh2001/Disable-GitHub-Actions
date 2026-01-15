@@ -1,0 +1,13 @@
+name: Disable    
+
+on: 
+ push:
+   branches: [ main ]
+
+jobs:
+  disable:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: disable workflow
+        run: echo "Disable workflow while pushing code"
